@@ -21,7 +21,7 @@
   <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
-  <a class="skip" href="#main"><span class="lang-en">Skip to content</span><span class="lang-ru">К содержанию</span></a>
+  <a class="skip" href="#main"><span class="lang-en">Skip to content</span><span class="lang-ru">К содержанию</span><span class="lang-es">Ir al contenido</span><span class="lang-pt">Pular para o conteúdo</span><span class="lang-de">Zum Inhalt springen</span><span class="lang-fr">Aller au contenu</span><span class="lang-ro">Salt la conținut</span></a>
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="brand" href="index.html">
@@ -29,16 +29,13 @@
       </a>
       <div class="header-right">
         <nav class="site-nav" id="site-nav">
-          <a href="#studio"><span class="lang-en">Studio</span><span class="lang-ru">Студия</span></a>
+          <a href="#studio"><span class="lang-en">Studio</span><span class="lang-ru">Студия</span><span class="lang-es">Estudio</span><span class="lang-pt">Estúdio</span><span class="lang-de">Studio</span><span class="lang-fr">Studio</span><span class="lang-ro">Studio</span></a>
           <a href="#game">Zodiac Shards</a>
-          <a href="terms.html"><span class="lang-en">Terms</span><span class="lang-ru">Условия</span></a>
-          <a href="privacy.html"><span class="lang-en">Privacy</span><span class="lang-ru">Конфиденциальность</span></a>
-          <a href="#contact"><span class="lang-en">Contact</span><span class="lang-ru">Контакты</span></a>
+          <a href="terms.html"><span class="lang-en">Terms</span><span class="lang-ru">Условия</span><span class="lang-es">Términos</span><span class="lang-pt">Termos</span><span class="lang-de">Bedingungen</span><span class="lang-fr">Conditions</span><span class="lang-ro">Termeni</span></a>
+          <a href="privacy.html"><span class="lang-en">Privacy</span><span class="lang-ru">Конфиденциальность</span><span class="lang-es">Privacidad</span><span class="lang-pt">Privacidade</span><span class="lang-de">Datenschutz</span><span class="lang-fr">Confidentialité</span><span class="lang-ro">Confidențialitate</span></a>
+          <a href="#contact"><span class="lang-en">Contact</span><span class="lang-ru">Контакты</span><span class="lang-es">Contacto</span><span class="lang-pt">Contato</span><span class="lang-de">Kontakt</span><span class="lang-fr">Contact</span><span class="lang-ro">Contact</span></a>
         </nav>
-        <div class="lang" role="group" aria-label="Language">
-          <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
-          <button type="button" data-set-lang="ru" aria-pressed="false">RU</button>
-        </div>
+        <div class="lang"><svg class="lang-globe" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><select data-lang-select aria-label="Language / Язык / Idioma / Sprache / Langue / Limbă"><option value="en">English</option><option value="ru">Русский</option><option value="es">Español</option><option value="pt">Português</option><option value="de">Deutsch</option><option value="fr">Français</option><option value="ro">Română</option></select></div>
         <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
           <span></span>
         </button>
@@ -50,43 +47,70 @@
     <section class="hero">
       <div class="wrap hero-inner">
         <img class="hero-logo" src="assets/logo-wordmark.png" width="1111" height="412" alt="Catla Media">
+        <div class="hero-play">
+          <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.catla.zodiacshards" target="_blank" rel="noopener" data-play-link>
+            <svg class="play-logo" viewBox="0 0 24 26" width="30" height="33" aria-hidden="true"><path fill="#32BBFF" d="M1.2.6 13.4 12.9 1.2 25.2C.9 24.9.7 24.4.7 23.8V2C.7 1.4.9.9 1.2.6z"/><path fill="#00F076" d="M1.2.6C1.7.1 2.5 0 3.4.5l14.2 8.1-4.2 4.3z"/><path fill="#FF3A44" d="M1.2 25.2l12.2-12.3 4.2 4.3-14.2 8.1c-.9.5-1.7.4-2.2-.1z"/><path fill="#FFD500" d="m17.6 8.6 4.7 2.7c1.3.7 1.3 2.5 0 3.2l-4.7 2.7-4.2-4.3z"/></svg>
+            <span class="pb-text"><span class="pb-top"><span class="lang-en">GET IT ON</span><span class="lang-ru">ДОСТУПНО В</span><span class="lang-es">DISPONIBLE EN</span><span class="lang-pt">DISPONÍVEL NO</span><span class="lang-de">JETZT BEI</span><span class="lang-fr">DISPONIBLE SUR</span><span class="lang-ro">DISPONIBIL PE</span></span><span class="pb-main">Google Play</span></span>
+          </a>
+          <p class="hero-play-note">Zodiac Shards · Android</p>
+        </div>
         <div class="actions">
-          <a class="btn btn-teal" href="#game"><span class="lang-en">See Zodiac Shards</span><span class="lang-ru">Игра Zodiac Shards</span></a>
-          <a class="btn btn-ghost" href="#contact"><span class="lang-en">Get in touch</span><span class="lang-ru">Написать нам</span></a>
+          <a class="btn btn-teal" href="#game"><span class="lang-en">See Zodiac Shards</span><span class="lang-ru">Игра Zodiac Shards</span><span class="lang-es">Ver Zodiac Shards</span><span class="lang-pt">Conheça Zodiac Shards</span><span class="lang-de">Zodiac Shards ansehen</span><span class="lang-fr">Découvrir Zodiac Shards</span><span class="lang-ro">Descoperă Zodiac Shards</span></a>
+          <a class="btn btn-ghost" href="#contact"><span class="lang-en">Get in touch</span><span class="lang-ru">Написать нам</span><span class="lang-es">Contáctanos</span><span class="lang-pt">Fale conosco</span><span class="lang-de">Kontakt aufnehmen</span><span class="lang-fr">Nous contacter</span><span class="lang-ro">Contactează-ne</span></a>
         </div>
       </div>
     </section>
 
     <section id="studio">
       <div class="wrap">
-        <p class="kicker"><span class="lang-en">What we do</span><span class="lang-ru">Чем мы занимаемся</span></p>
-        <h2><span class="lang-en">Studio services</span><span class="lang-ru">Услуги студии</span></h2>
+        <p class="kicker"><span class="lang-en">What we do</span><span class="lang-ru">Чем мы занимаемся</span><span class="lang-es">Qué hacemos</span><span class="lang-pt">O que fazemos</span><span class="lang-de">Was wir machen</span><span class="lang-fr">Ce que nous faisons</span><span class="lang-ro">Ce facem</span></p>
+        <h2><span class="lang-en">Studio services</span><span class="lang-ru">Услуги студии</span><span class="lang-es">Servicios del estudio</span><span class="lang-pt">Serviços do estúdio</span><span class="lang-de">Leistungen des Studios</span><span class="lang-fr">Services du studio</span><span class="lang-ro">Serviciile studioului</span></h2>
         <p class="section-intro lang-en">Catla Media is an AI-powered creative studio. We help ideas land clearly on screen — in graphics, in film, and in playable worlds.</p>
         <p class="section-intro lang-ru">Catla Media — творческая студия, которая использует ИИ в работе. Мы помогаем идеям ясно выглядеть на экране: в графике, в видео и в играх.</p>
+        <p class="section-intro lang-es">Catla Media es un estudio creativo impulsado por IA. Ayudamos a que las ideas lleguen con claridad a la pantalla: en gráficos, en vídeo y en mundos jugables.</p>
+        <p class="section-intro lang-pt">A Catla Media é um estúdio criativo movido a IA. Ajudamos ideias a chegarem com clareza à tela — em gráficos, em vídeo e em mundos jogáveis.</p>
+        <p class="section-intro lang-de">Catla Media ist ein KI-gestütztes Kreativstudio. Wir bringen Ideen klar auf den Bildschirm – als Grafik, als Film und als spielbare Welten.</p>
+        <p class="section-intro lang-fr">Catla Media est un studio créatif propulsé par l’IA. Nous aidons les idées à prendre forme clairement à l’écran — en graphisme, en vidéo et dans des mondes jouables.</p>
+        <p class="section-intro lang-ro">Catla Media este un studio creativ bazat pe inteligență artificială. Ajutăm ideile să ajungă clar pe ecran — în grafică, în film și în lumi în care poți juca.</p>
         <div class="cards">
           <article class="card">
             <div class="icon-blob" aria-hidden="true">
               <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M7 15V9M12 15V8M17 15v-4"/></svg>
             </div>
-            <h3><span class="lang-en">Infographics</span><span class="lang-ru">Инфографика</span></h3>
+            <h3><span class="lang-en">Infographics</span><span class="lang-ru">Инфографика</span><span class="lang-es">Infografías</span><span class="lang-pt">Infográficos</span><span class="lang-de">Infografiken</span><span class="lang-fr">Infographies</span><span class="lang-ro">Infografice</span></h3>
             <p class="lang-en">Clear visual stories for complex information — charts, explainers and illustrated graphics.</p>
             <p class="lang-ru">Понятные визуальные истории для сложной информации: схемы, объяснения и иллюстрированная графика.</p>
+            <p class="lang-es">Historias visuales claras para información compleja: gráficos, piezas explicativas e ilustraciones.</p>
+            <p class="lang-pt">Histórias visuais claras para informações complexas — gráficos, explicativos e ilustrações.</p>
+            <p class="lang-de">Klare visuelle Geschichten für komplexe Inhalte – Diagramme, Erklärgrafiken und Illustrationen.</p>
+            <p class="lang-fr">Des récits visuels clairs pour des informations complexes — graphiques, visuels explicatifs et illustrations.</p>
+            <p class="lang-ro">Povești vizuale clare pentru informații complexe — grafice, materiale explicative și ilustrații.</p>
           </article>
           <article class="card">
             <div class="icon-blob" aria-hidden="true">
               <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="m10 9 6 3-6 3V9z"/></svg>
             </div>
-            <h3><span class="lang-en">Video &amp; media production</span><span class="lang-ru">Видео и медиапроизводство</span></h3>
+            <h3><span class="lang-en">Video &amp; media production</span><span class="lang-ru">Видео и медиапроизводство</span><span class="lang-es">Producción de vídeo y medios</span><span class="lang-pt">Produção de vídeo e mídia</span><span class="lang-de">Video- &amp; Medienproduktion</span><span class="lang-fr">Production vidéo et médias</span><span class="lang-ro">Producție video și media</span></h3>
             <p class="lang-en">Short films, promotional videos and motion media, from concept through to a finished cut.</p>
             <p class="lang-ru">Короткометражки, проморолики и моушн-медиа: от идеи до готового монтажа.</p>
+            <p class="lang-es">Cortometrajes, vídeos promocionales y contenido animado, desde la idea hasta el montaje final.</p>
+            <p class="lang-pt">Curtas, vídeos promocionais e conteúdo animado, da ideia à edição final.</p>
+            <p class="lang-de">Kurzfilme, Werbevideos und Motion-Media – vom Konzept bis zum fertigen Schnitt.</p>
+            <p class="lang-fr">Courts métrages, vidéos promotionnelles et motion design, du concept au montage final.</p>
+            <p class="lang-ro">Scurtmetraje, clipuri promoționale și conținut animat, de la concept până la montajul final.</p>
           </article>
           <article class="card">
             <div class="icon-blob" aria-hidden="true">
               <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 15v-2a6 6 0 1 1 12 0v2"/><rect x="4" y="15" width="4" height="5" rx="1"/><rect x="16" y="15" width="4" height="5" rx="1"/></svg>
             </div>
-            <h3><span class="lang-en">Games</span><span class="lang-ru">Игры</span></h3>
+            <h3><span class="lang-en">Games</span><span class="lang-ru">Игры</span><span class="lang-es">Juegos</span><span class="lang-pt">Jogos</span><span class="lang-de">Spiele</span><span class="lang-fr">Jeux</span><span class="lang-ro">Jocuri</span></h3>
             <p class="lang-en">Original games for Android, starting with Zodiac Shards — a voxel zombie wave shooter with twelve zodiac powers.</p>
             <p class="lang-ru">Собственные игры для Android. Первая из них — Zodiac Shards, воксельный зомби-шутер с двенадцатью силами зодиака.</p>
+            <p class="lang-es">Juegos originales para Android, empezando por Zodiac Shards: un shooter vóxel de oleadas de zombis con doce poderes del zodiaco.</p>
+            <p class="lang-pt">Jogos originais para Android, começando por Zodiac Shards — um shooter de hordas de zumbis em voxel com doze poderes do zodíaco.</p>
+            <p class="lang-de">Eigene Spiele für Android, angefangen mit Zodiac Shards – einem Voxel-Zombie-Wellenshooter mit zwölf Tierkreis-Kräften.</p>
+            <p class="lang-fr">Des jeux originaux pour Android, à commencer par Zodiac Shards — un jeu de tir en voxels face à des vagues de zombies, avec douze pouvoirs du zodiaque.</p>
+            <p class="lang-ro">Jocuri originale pentru Android, începând cu Zodiac Shards — un shooter voxel cu valuri de zombi și douăsprezece puteri zodiacale.</p>
           </article>
         </div>
       </div>
@@ -101,22 +125,27 @@
               <img src="assets/icon-zodiac-shards.png" width="192" height="192" alt="">
               <div>
                 <h2>Zodiac Shards</h2>
-                <p style="margin:0;color:var(--muted)"><span class="lang-en">Voxel zombie wave shooter</span><span class="lang-ru">Воксельный зомби-шутер с волнами</span></p>
+                <p style="margin:0;color:var(--muted)"><span class="lang-en">Voxel zombie wave shooter</span><span class="lang-ru">Воксельный зомби-шутер с волнами</span><span class="lang-es">Shooter vóxel de oleadas de zombis</span><span class="lang-pt">Shooter de hordas de zumbis em voxel</span><span class="lang-de">Voxel-Zombie-Wellenshooter</span><span class="lang-fr">Jeu de tir voxel contre des vagues de zombies</span><span class="lang-ro">Shooter voxel cu valuri de zombi</span></p>
               </div>
             </div>
             <p class="lang-en">Create a hero — name, gender and skin tone — then pick one of 12 zodiac signs, each with its own power. Fight waves of the undead through city, forest, school, crater and amusement park maps, and take on bosses along the way.</p>
             <p class="lang-ru">Создайте героя — имя, пол и цвет кожи — и выберите один из 12 знаков зодиака, у каждого своя сила. Сражайтесь с волнами нежити в городе, лесу, школе, кратере и парке развлечений и побеждайте боссов.</p>
+            <p class="lang-es">Crea un héroe —nombre, género y tono de piel— y elige uno de los 12 signos del zodiaco, cada uno con su propio poder. Lucha contra oleadas de no muertos en los mapas de la ciudad, el bosque, la escuela, el cráter y el parque de atracciones, y enfréntate a jefes por el camino.</p>
+            <p class="lang-pt">Crie um herói — nome, gênero e tom de pele — e escolha um dos 12 signos do zodíaco, cada um com seu próprio poder. Enfrente hordas de mortos-vivos nos mapas da cidade, floresta, escola, cratera e parque de diversões, e derrote chefes pelo caminho.</p>
+            <p class="lang-de">Erstelle deinen Helden – Name, Geschlecht und Hautton – und wähle eines von 12 Tierkreiszeichen, jedes mit eigener Kraft. Kämpfe dich durch Wellen von Untoten auf den Karten Stadt, Wald, Schule, Krater und Freizeitpark und stell dich unterwegs mächtigen Bossen.</p>
+            <p class="lang-fr">Crée ton héros — nom, genre et couleur de peau — puis choisis l’un des 12 signes du zodiaque, chacun doté de son propre pouvoir. Affronte des vagues de morts-vivants sur les cartes de la ville, de la forêt, de l’école, du cratère et du parc d’attractions, et terrasse des boss en chemin.</p>
+            <p class="lang-ro">Creează-ți eroul — nume, gen și culoarea pielii — apoi alege unul dintre cele 12 semne zodiacale, fiecare cu puterea lui. Luptă cu valuri de morți-vii pe hărțile oraș, pădure, școală, crater și parc de distracții și înfruntă boși pe parcurs.</p>
             <ul class="meta">
               <li>Android</li>
               <li>com.catla.zodiacshards</li>
-              <li><span class="lang-en">12 zodiac signs</span><span class="lang-ru">12 знаков зодиака</span></li>
-              <li><span class="lang-en">5 maps + bosses</span><span class="lang-ru">5 карт и боссы</span></li>
+              <li><span class="lang-en">12 zodiac signs</span><span class="lang-ru">12 знаков зодиака</span><span class="lang-es">12 signos del zodiaco</span><span class="lang-pt">12 signos do zodíaco</span><span class="lang-de">12 Tierkreiszeichen</span><span class="lang-fr">12 signes du zodiaque</span><span class="lang-ro">12 semne zodiacale</span></li>
+              <li><span class="lang-en">5 maps + bosses</span><span class="lang-ru">5 карт и боссы</span><span class="lang-es">5 mapas + jefes</span><span class="lang-pt">5 mapas + chefes</span><span class="lang-de">5 Karten + Bosse</span><span class="lang-fr">5 cartes + boss</span><span class="lang-ro">5 hărți + boși</span></li>
             </ul>
             <div class="actions" style="justify-content:flex-start">
-              <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.catla.zodiacshards" rel="noopener">
-                <span class="lang-en">Get it on Google Play</span><span class="lang-ru">Скачать в Google Play</span>
+              <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.catla.zodiacshards" target="_blank" rel="noopener" data-play-link>
+                <span class="lang-en">Get it on Google Play</span><span class="lang-ru">Скачать в Google Play</span><span class="lang-es">Disponible en Google Play</span><span class="lang-pt">Disponível no Google Play</span><span class="lang-de">Jetzt bei Google Play</span><span class="lang-fr">Disponible sur Google Play</span><span class="lang-ro">Disponibil pe Google Play</span>
               </a>
-              <a class="btn btn-ghost" href="privacy.html"><span class="lang-en">Privacy policy</span><span class="lang-ru">Политика конфиденциальности</span></a>
+              <a class="btn btn-ghost" href="privacy.html"><span class="lang-en">Privacy policy</span><span class="lang-ru">Политика конфиденциальности</span><span class="lang-es">Política de privacidad</span><span class="lang-pt">Política de privacidade</span><span class="lang-de">Datenschutzerklärung</span><span class="lang-fr">Politique de confidentialité</span><span class="lang-ro">Politica de confidențialitate</span></a>
             </div>
           </div>
           <div class="shots">
@@ -124,11 +153,21 @@
               <img src="assets/shot-city.jpg" width="1280" height="576" alt="Zodiac Shards: a firefight on a city street, first-person view with an orange launcher.">
               <figcaption class="lang-en">City map — wave combat in the streets.</figcaption>
               <figcaption class="lang-ru">Город — бой на улицах, волна за волной.</figcaption>
+              <figcaption class="lang-es">Mapa de la ciudad: combate por oleadas en las calles.</figcaption>
+              <figcaption class="lang-pt">Mapa da cidade — combate em hordas pelas ruas.</figcaption>
+              <figcaption class="lang-de">Stadtkarte – Wellenkämpfe in den Straßen.</figcaption>
+              <figcaption class="lang-fr">Carte de la ville — combats par vagues dans les rues.</figcaption>
+              <figcaption class="lang-ro">Harta orașului — lupte în valuri pe străzi.</figcaption>
             </figure>
             <figure class="shot">
               <img src="assets/shot-park.jpg" width="1280" height="576" alt="Zodiac Shards: the amusement park map, with a circus tent, trees and incoming enemies.">
               <figcaption class="lang-en">Amusement park — tents, rides and incoming waves.</figcaption>
               <figcaption class="lang-ru">Парк развлечений — шатры, аттракционы и новые волны врагов.</figcaption>
+              <figcaption class="lang-es">Parque de atracciones: carpas, atracciones y nuevas oleadas.</figcaption>
+              <figcaption class="lang-pt">Parque de diversões — tendas, brinquedos e hordas chegando.</figcaption>
+              <figcaption class="lang-de">Freizeitpark – Zelte, Fahrgeschäfte und anrückende Wellen.</figcaption>
+              <figcaption class="lang-fr">Parc d’attractions — chapiteaux, manèges et vagues d’ennemis.</figcaption>
+              <figcaption class="lang-ro">Parc de distracții — corturi, carusele și valuri de inamici.</figcaption>
             </figure>
           </div>
         </div>
@@ -137,16 +176,21 @@
 
     <section id="contact">
       <div class="wrap">
-        <p class="kicker"><span class="lang-en">Contact</span><span class="lang-ru">Контакты</span></p>
-        <h2><span class="lang-en">Say hello</span><span class="lang-ru">Напишите нам</span></h2>
+        <p class="kicker"><span class="lang-en">Contact</span><span class="lang-ru">Контакты</span><span class="lang-es">Contacto</span><span class="lang-pt">Contato</span><span class="lang-de">Kontakt</span><span class="lang-fr">Contact</span><span class="lang-ro">Contact</span></p>
+        <h2><span class="lang-en">Say hello</span><span class="lang-ru">Напишите нам</span><span class="lang-es">Escríbenos</span><span class="lang-pt">Diga olá</span><span class="lang-de">Sag hallo</span><span class="lang-fr">Dites bonjour</span><span class="lang-ro">Scrie-ne</span></h2>
         <p class="section-intro lang-en">For studio work, press, privacy requests or anything about Zodiac Shards, email Catla Media. We do not publish a phone number on this site.</p>
         <p class="section-intro lang-ru">По работе студии, для прессы, по вопросам конфиденциальности или об игре Zodiac Shards пишите на почту Catla Media. Телефон на сайте не публикуем.</p>
+        <p class="section-intro lang-es">Para trabajos del estudio, prensa, solicitudes de privacidad o cualquier cosa sobre Zodiac Shards, escribe a Catla Media por correo. No publicamos ningún número de teléfono en este sitio.</p>
+        <p class="section-intro lang-pt">Para trabalhos do estúdio, imprensa, solicitações de privacidade ou qualquer assunto sobre Zodiac Shards, envie um e-mail para a Catla Media. Não publicamos número de telefone neste site.</p>
+        <p class="section-intro lang-de">Für Studioaufträge, Presseanfragen, Datenschutzanliegen oder alles rund um Zodiac Shards schreib Catla Media eine E-Mail. Eine Telefonnummer veröffentlichen wir auf dieser Website nicht.</p>
+        <p class="section-intro lang-fr">Pour un projet avec le studio, la presse, une demande liée à la confidentialité ou toute question sur Zodiac Shards, écrivez à Catla Media par e-mail. Nous ne publions pas de numéro de téléphone sur ce site.</p>
+        <p class="section-intro lang-ro">Pentru proiecte de studio, presă, solicitări privind confidențialitatea sau orice legat de Zodiac Shards, scrie-i un e-mail Catla Media. Nu publicăm un număr de telefon pe acest site.</p>
         <div class="contact-box">
           <div>
             <p style="margin:0 0 0.2rem;color:var(--muted);font-size:0.85rem;letter-spacing:.08em;text-transform:uppercase;font-weight:700">Email</p>
             <a class="mail" href="mailto:catlasmedia@gmail.com">catlasmedia@gmail.com</a>
           </div>
-          <a class="btn btn-teal" href="mailto:catlasmedia@gmail.com"><span class="lang-en">Write to us</span><span class="lang-ru">Написать письмо</span></a>
+          <a class="btn btn-teal" href="mailto:catlasmedia@gmail.com"><span class="lang-en">Write to us</span><span class="lang-ru">Написать письмо</span><span class="lang-es">Enviar correo</span><span class="lang-pt">Enviar e-mail</span><span class="lang-de">E-Mail schreiben</span><span class="lang-fr">Nous écrire</span><span class="lang-ro">Trimite un e-mail</span></a>
         </div>
       </div>
     </section>
@@ -158,10 +202,15 @@
         <a class="footer-brand" href="index.html"><img src="assets/logo-wordmark-sm.png" width="800" height="297" alt="Catla Media"></a>
         <p class="fine lang-en">Catla Media · United Kingdom. These pages are for information about the studio and its apps; they do not replace legal advice.</p>
         <p class="fine lang-ru">Catla Media · Великобритания. Эти страницы рассказывают о студии и приложениях; они не заменяют юридическую консультацию.</p>
+        <p class="fine lang-es">Catla Media · Reino Unido. Estas páginas ofrecen información sobre el estudio y sus aplicaciones; no sustituyen el asesoramiento legal.</p>
+        <p class="fine lang-pt">Catla Media · Reino Unido. Estas páginas trazem informações sobre o estúdio e seus apps; não substituem orientação jurídica.</p>
+        <p class="fine lang-de">Catla Media · Vereinigtes Königreich. Diese Seiten informieren über das Studio und seine Apps; sie ersetzen keine Rechtsberatung.</p>
+        <p class="fine lang-fr">Catla Media · Royaume-Uni. Ces pages présentent le studio et ses applications ; elles ne remplacent pas un conseil juridique.</p>
+        <p class="fine lang-ro">Catla Media · Regatul Unit. Aceste pagini oferă informații despre studio și aplicațiile sale; nu înlocuiesc consultanța juridică.</p>
       </div>
       <div class="footer-links">
-        <a href="terms.html"><span class="lang-en">Terms of Use</span><span class="lang-ru">Условия использования</span></a>
-        <a href="privacy.html"><span class="lang-en">Privacy Policy</span><span class="lang-ru">Политика конфиденциальности</span></a>
+        <a href="terms.html"><span class="lang-en">Terms of Use</span><span class="lang-ru">Условия использования</span><span class="lang-es">Términos de uso</span><span class="lang-pt">Termos de uso</span><span class="lang-de">Nutzungsbedingungen</span><span class="lang-fr">Conditions d’utilisation</span><span class="lang-ro">Termeni de utilizare</span></a>
+        <a href="privacy.html"><span class="lang-en">Privacy Policy</span><span class="lang-ru">Политика конфиденциальности</span><span class="lang-es">Política de privacidad</span><span class="lang-pt">Política de Privacidade</span><span class="lang-de">Datenschutzerklärung</span><span class="lang-fr">Politique de confidentialité</span><span class="lang-ro">Politica de confidențialitate</span></a>
         <a href="app-ads.txt">app-ads.txt</a>
         <a href="mailto:catlasmedia@gmail.com">catlasmedia@gmail.com</a>
       </div>
